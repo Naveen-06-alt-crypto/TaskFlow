@@ -1,3 +1,19 @@
+# 🚀 TaskFlow – Smart Task Management Application
+
+🌐 **Live Website:** https://taskflow-app-nu-one.vercel.app
+
+TaskFlow is a productivity and task management application that helps users organize, manage and track their daily tasks.
+
+### Live Demo
+Visit the application: https://taskflow-app-nu-one.vercel.app
+
+### Features
+- User Registration and Login
+- Secure Firebase Authentication
+- Create, Update and Delete Tasks
+- Task Management Dashboard
+- Cloud Firestore Database
+- Responsive User Interface
 # TASKFLOW
 
 A full-stack personal task management web application built with **HTML5**, **CSS3**, **Vanilla JavaScript**, **Firebase Authentication**, and **Cloud Firestore**.
